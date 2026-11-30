@@ -6,7 +6,7 @@ Senior Mobile Engineer (Flutter) at Al Rajhi Takaful, Cairo, Egypt. Arabic (nati
 
 ## Stats
 
-| 7+ years | 10+ production iOS and Android apps | 1M+ combined downloads | 20K+ ratings averaging 4.3+ |
+| 7+ years | 10+ production iOS and Android apps | 1.1M+ combined downloads | 20K+ ratings averaging 4.3+ |
 | --- | --- | --- | --- |
 
 ## Proof
