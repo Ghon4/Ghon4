@@ -1,26 +1,59 @@
-# Mohamed Ghoniem
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-light.svg" alt="Mohamed Ghoniem, Senior Mobile Engineer (Flutter)" width="100%">
+</picture>
 
-Senior Mobile Engineer (Flutter) at Al Rajhi Takaful, Cairo, Egypt. Arabic (native), English (C1). Open to remote roles and relocation (Gulf / EU).
+I build and ship production mobile apps end to end: Flutter first, with native iOS and Android where the platform calls for it, clean modular architecture, and release pipelines measured in minutes instead of days.
 
-[Live site](https://ghon4.github.io) · [Portfolio](https://ghon4.github.io) · [LinkedIn](https://www.linkedin.com/in/mohamed-ghoniem/)
+[**Live site**](https://ghon4.github.io) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/mohamed-ghoniem/) &nbsp;·&nbsp; [**Email**](mailto:mohamed.maher.ghoniem@gmail.com)
 
 ## Stats
 
-| 7+ years | 10+ production iOS and Android apps | 1.1M+ combined downloads | 20K+ ratings averaging 4.3+ |
-| --- | --- | --- | --- |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
+  <img src="assets/stats-light.svg" alt="7+ years, 10+ production apps, 1.1M+ combined downloads, 4.3 average rating from 20K+ reviews" width="100%">
+</picture>
 
-## Proof
+## Selected work
 
-| Project | What it does | Stack | Link |
-| --- | --- | --- | --- |
-| Ghon4.github.io | Personal portfolio of production iOS and Android apps I have shipped. | HTML (static site) | [ghon4.github.io](https://ghon4.github.io) |
+<a href="https://ghon4.github.io"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-01-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/card-01-light.svg">
+  <img src="assets/card-01-light.svg" alt="Ghon4.github.io, personal portfolio" width="100%">
+</picture></a>
 
-## Languages and tools
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-02-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/card-02-light.svg">
+  <img src="assets/card-02-light.svg" alt="Al Rajhi Takaful, insurance app: policies, claims and digital services" width="100%">
+</picture>
 
-**Dart / Flutter.** I design and ship production iOS and Android apps with clean, modular architecture, including policy, claims, and payment flows.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-03-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/card-03-light.svg">
+  <img src="assets/card-03-light.svg" alt="InGame, gamified football platform built for Openner.vc" width="100%">
+</picture>
 
-**Kotlin / Java.** I write platform channels and native Android integrations for camera, NFC, and payment SDKs when Flutter plugins fall short.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-04-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/card-04-light.svg">
+  <img src="assets/card-04-light.svg" alt="Qoodz, dining discount network across the UAE" width="100%">
+</picture>
 
-**Firebase.** I use Auth, FCM, Crashlytics, and real-time sync in production apps.
+Ten case studies, with the numbers behind each one: [ghon4.github.io](https://ghon4.github.io)
 
-**CI/CD (Codemagic and Fastlane).** I built release pipelines that cut release time from 2 days to 30 minutes.
+## Stack
+
+**Mobile.** Flutter 3, Dart 3, Kotlin / Java, Swift, and native platform channels where a plugin falls short: camera, NFC, payment SDKs.
+
+**Architecture.** Clean Architecture, BLoC and Riverpod, offline-first storage (Hive, SQLite, Isar), white-label builds with Android flavors and iOS schemes.
+
+**Quality and release.** CodeMagic, GitHub Actions and Fastlane pipelines that cut release time from two days to under 30 minutes. Firebase Auth, FCM and Crashlytics, Sentry, unit / widget / integration tests on every module.
+
+**Arabic and RTL.** Arabic-native, with direct Gulf-market delivery and i18n / l10n shipped in every app above.
+
+## Currently
+
+Senior Mobile Engineer at **Al Rajhi Takaful** in Cairo, shipping policy, claims and digital-service modules in an insurance app with 1M+ downloads and 20K+ ratings. Open to remote senior roles and relocation (Gulf / EU).
