@@ -18,11 +18,11 @@ I build and ship production mobile apps end to end: Flutter first, with native i
 
 ## Selected work
 
-<a href="https://ghon4.github.io"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-01-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/card-01-light.svg">
   <img src="assets/card-01-light.svg" alt="Ghon4.github.io, personal portfolio" width="100%">
-</picture></a>
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-02-dark.svg">
