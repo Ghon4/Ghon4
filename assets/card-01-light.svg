@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Ghon4.github.io: Personal portfolio: 10 shipped-app case studies, CV, and contact.">
+<defs>
+<linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0284C7" stop-opacity="0.95"/><stop offset="1" stop-color="#0284C7" stop-opacity="0.15"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1200" height="182" rx="18" fill="#FFFFFF" stroke="#D7DEE8" stroke-width="1.5"/>
+<text x="34" y="52" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#0284C7">01</text>
+<text x="34" y="100" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.4" fill="#0B1220">Ghon4.github.io</text>
+<text x="34" y="132" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#475569">Personal portfolio: 10 shipped-app case studies, CV, and contact.</text>
+<rect x="34" y="146" width="55" height="29" rx="14" fill="#F1F5F9" stroke="#D7DEE8" stroke-width="1"/><text x="62" y="165" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#475569" text-anchor="middle">HTML</text><rect x="97" y="146" width="113" height="29" rx="14" fill="#F1F5F9" stroke="#D7DEE8" stroke-width="1"/><text x="154" y="165" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#475569" text-anchor="middle">GitHub Pages</text>
+<g><rect x="1058" y="40" width="108" height="30" rx="15" fill="#0284C7" fill-opacity="0.14" stroke="#0284C7" stroke-opacity="0.6"/><circle cx="1076" cy="55" r="4" fill="#0284C7"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle><text x="1088" y="60" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.5" fill="#0284C7">LIVE</text></g>
+</svg>
