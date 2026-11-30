@@ -2,7 +2,7 @@
 
 Senior Mobile Engineer (Flutter) at Al Rajhi Takaful, Cairo, Egypt. Arabic (native), English (C1). Open to remote roles and relocation (Gulf / EU).
 
-[Portfolio](https://ghon4.github.io) · [LinkedIn](https://www.linkedin.com/in/mohamed-ghoniem/)
+[Live site](https://ghon4.github.io) · [Portfolio](https://ghon4.github.io) · [LinkedIn](https://www.linkedin.com/in/mohamed-ghoniem/)
 
 ## Stats
 
@@ -13,9 +13,6 @@ Senior Mobile Engineer (Flutter) at Al Rajhi Takaful, Cairo, Egypt. Arabic (nati
 
 | Project | What it does | Stack | Link |
 | --- | --- | --- | --- |
-| mal-ledger | In-memory multi-currency account ledger core. Pure Dart, no UI. | Dart, layered domain modules | [github.com/Ghon4/mal-ledger](https://github.com/Ghon4/mal-ledger) |
-| currency_tracker_axis | Tracks EGP exchange rates against major currencies, with a 7-day chart and offline cache. | Flutter, Dart, BLoC, clean architecture | [github.com/Ghon4/currency_tracker_axis](https://github.com/Ghon4/currency_tracker_axis) |
-| expences_tracker | Expense and income tracker with multi-currency conversion, receipt attachments, and CSV/PDF export. | Flutter, Dart, BLoC, clean architecture | [github.com/Ghon4/expences_tracker](https://github.com/Ghon4/expences_tracker) |
 | Ghon4.github.io | Personal portfolio of production iOS and Android apps I have shipped. | HTML (static site) | [ghon4.github.io](https://ghon4.github.io) |
 
 ## Languages and tools
