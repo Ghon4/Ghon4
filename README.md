@@ -86,4 +86,4 @@ Three write-ups, each with the numbers behind it and what it is not: [ghon4.gith
 
 ## Currently
 
-Senior Mobile Engineer at **Al Rajhi Takaful** in Cairo, shipping policy, claims and digital-service modules in an insurance app with 1.1M+ downloads and 20K+ ratings. Open to senior Flutter and AI engineering roles, remote or relocating.
+Senior Software Engineer at **Al Rajhi Takaful** in Cairo, shipping policy, claims and digital-service modules in an insurance app with 1.1M+ downloads and 20K+ ratings. Open to senior Flutter and AI engineering roles, remote or relocating.
