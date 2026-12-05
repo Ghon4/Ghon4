@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Al Rajhi Takaful: Insurance app: policies, claims and digital services. 8+ modules, 1.1M+ downloads.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Al Rajhi Takaful: Insurance app: policies, claims and digital services. 8+ modules, 1M+ downloads.">
 <defs>
 <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#818CF8" stop-opacity="0.95"/><stop offset="1" stop-color="#818CF8" stop-opacity="0.15"/></linearGradient>
 </defs>
 <rect x="0" y="0" width="1200" height="182" rx="18" fill="#151E2E" stroke="#26334A" stroke-width="1.5"/>
 <text x="34" y="52" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#818CF8">02</text>
 <text x="34" y="100" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.4" fill="#F1F5F9">Al Rajhi Takaful</text>
-<text x="34" y="132" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#9AA9BE">Insurance app: policies, claims and digital services. 8+ modules, 1.1M+ downloads.</text>
+<text x="34" y="132" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#9AA9BE">Insurance app: policies, claims and digital services. 8+ modules, 1M+ downloads.</text>
 <rect x="34" y="146" width="77" height="29" rx="14" fill="#1B2739" stroke="#2C3D57" stroke-width="1"/><text x="72" y="165" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#9AA9BE" text-anchor="middle">Flutter</text><rect x="119" y="146" width="55" height="29" rx="14" fill="#1B2739" stroke="#2C3D57" stroke-width="1"/><text x="147" y="165" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#9AA9BE" text-anchor="middle">BLoC</text><rect x="182" y="146" width="157" height="29" rx="14" fill="#1B2739" stroke="#2C3D57" stroke-width="1"/><text x="261" y="165" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#9AA9BE" text-anchor="middle">Clean Architecture</text>
 <text x="1136" y="104" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" fill="#818CF8" fill-opacity="0.9">&#8594;</text>
 </svg>
