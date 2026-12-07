@@ -72,6 +72,14 @@ Ten case studies, with the numbers behind each one: [ghon4.github.io](https://gh
 
 Three write-ups, each with the numbers behind it and what it is not: [ghon4.github.io/ai-projects](https://ghon4.github.io/ai-projects)
 
+## Upstream
+
+Fixes sent to the projects I build on.
+
+- **LiveKit Flutter SDK**: permission changes in a call now reach every participant, and permissions that stay the same stay quiet. [Pull request #1338](https://github.com/livekit/client-sdk-flutter/pull/1338), merged.
+- **LeanCode Marionette**: the CLI now exits quietly when the program reading its output closes the pipe, instead of dying with an unhandled error. [Pull request #164](https://github.com/leancodepl/marionette_mcp/pull/164), open.
+- **flutter_edge_ai**: a design proposal for a session that stays wedged after a generation fails, since the fix needs the session rebuilt. [Issue #882](https://github.com/DenisovAV/flutter_edge_ai/issues/882), no code yet.
+
 ## Stack
 
 **Mobile.** Flutter 3, Dart 3, Kotlin / Java, Swift, and native platform channels where a plugin falls short: camera, NFC, payment SDKs.
