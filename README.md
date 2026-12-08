@@ -77,6 +77,8 @@ Three write-ups, each with the numbers behind it and what it is not: [ghon4.gith
 Fixes sent to the projects I build on.
 
 - **LiveKit Flutter SDK**: permission changes in a call now reach every participant, and permissions that stay the same stay quiet. [Pull request #1338](https://github.com/livekit/client-sdk-flutter/pull/1338), merged.
+- **flutter3d**: a Windows build stopped on a shader that was in the package, because the shader map was keyed by the separator the host's paths use. [Pull request #93](https://github.com/pleiondev/flutter3d/pull/93), open.
+- **flutter3d**: pub.dev listed `pointer_lock` for macOS alone, so every package depending on it read as blocked on Android and iOS, where there is no pointer to capture. [Pull request #94](https://github.com/pleiondev/flutter3d/pull/94), open.
 - **LeanCode Marionette**: the CLI now exits quietly when the program reading its output closes the pipe, instead of dying with an unhandled error. [Pull request #164](https://github.com/leancodepl/marionette_mcp/pull/164), open.
 - **flutter_edge_ai**: a design proposal for a session that stays wedged after a generation fails, since the fix needs the session rebuilt. [Issue #882](https://github.com/DenisovAV/flutter_edge_ai/issues/882), no code yet.
 
