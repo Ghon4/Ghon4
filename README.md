@@ -6,7 +6,7 @@
 
 I build and ship production mobile apps end to end: Flutter first, with native iOS and Android where the platform calls for it, clean modular architecture, and release pipelines measured in minutes instead of days. Lately the same care goes into AI systems: retrieval that cites the sources behind an answer, an agent that cannot act without a person, and an on-device path that keeps the text on the phone.
 
-[**Live site**](https://ghon4.github.io) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/mohamed-ghoniem/) &nbsp;·&nbsp; [**Email**](mailto:mohamed.maher.ghoniem@gmail.com)
+[**Portfolio**](https://ghon4.github.io/) &nbsp;·&nbsp; [**AI portfolio**](https://ghon4.github.io/ai-projects/) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/mohamed-ghoniem/) &nbsp;·&nbsp; [**Email**](mailto:mohamed.maher.ghoniem@gmail.com)
 
 ## Stats
 
@@ -18,31 +18,39 @@ I build and ship production mobile apps end to end: Flutter first, with native i
 
 ## Selected work
 
+<a href="https://ghon4.github.io/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-01-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/card-01-light.svg">
   <img src="assets/card-01-light.svg" alt="Ghon4.github.io, personal portfolio" width="100%">
 </picture>
+</a>
 
+<a href="https://ghon4.github.io/work/al-rajhi-takaful/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-02-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/card-02-light.svg">
   <img src="assets/card-02-light.svg" alt="Al Rajhi Takaful, insurance app: policies, claims and digital services" width="100%">
 </picture>
+</a>
 
+<a href="https://ghon4.github.io/work/ingame/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-03-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/card-03-light.svg">
   <img src="assets/card-03-light.svg" alt="InGame, gamified football platform built for Openner.vc" width="100%">
 </picture>
+</a>
 
+<a href="https://ghon4.github.io/work/qoodz/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-04-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/card-04-light.svg">
   <img src="assets/card-04-light.svg" alt="Qoodz, dining discount network across the UAE" width="100%">
 </picture>
+</a>
 
-Ten case studies, with the numbers behind each one: [ghon4.github.io](https://ghon4.github.io)
+Case studies: [Al Rajhi Takaful](https://ghon4.github.io/work/al-rajhi-takaful/) · [InGame](https://ghon4.github.io/work/ingame/) · [Qoodz](https://ghon4.github.io/work/qoodz/) · [All 10 projects](https://ghon4.github.io/#projects)
 
 ## AI systems
 
@@ -70,17 +78,22 @@ Ten case studies, with the numbers behind each one: [ghon4.github.io](https://gh
 </picture>
 </a>
 
-Three write-ups, each with the numbers behind it and what it is not: [ghon4.github.io/ai-projects](https://ghon4.github.io/ai-projects)
+Case studies: [On-device summary](https://ghon4.github.io/ai-projects/work/on-device-summary/) · [Document chat](https://ghon4.github.io/ai-projects/work/document-chat-rag/) · [Bounded agent](https://ghon4.github.io/ai-projects/work/bounded-agent/)
+
+**[Booking Operator](https://ghon4.github.io/ai-projects/work/booking-operator/)**: an Egyptian Arabic Telegram bot that qualifies service requests, offers two slots, and books only after the owner approves. [GitHub repo](https://github.com/Ghon4/booking-operator).
+
+[All four AI case studies](https://ghon4.github.io/ai-projects/)
 
 ## Upstream
 
 Fixes sent to the projects I build on.
 
 - **LiveKit Flutter SDK**: permission changes in a call now reach every participant, and permissions that stay the same stay quiet. [Pull request #1338](https://github.com/livekit/client-sdk-flutter/pull/1338), merged.
+- **LiveKit Flutter SDK**: republish a muted microphone after reconnect without restarting audio capture. [Pull request #1357](https://github.com/livekit/client-sdk-flutter/pull/1357), open.
+- **LiveKit Flutter SDK**: run the track processor outside the publish lock so a slow processor does not hold up unrelated operations. [Pull request #1358](https://github.com/livekit/client-sdk-flutter/pull/1358), open.
 - **flutter3d**: a Windows build stopped on a shader that was in the package, because the shader map was keyed by the separator the host's paths use. [Pull request #93](https://github.com/pleiondev/flutter3d/pull/93), open.
-- **flutter3d**: pub.dev listed `pointer_lock` for macOS alone, so every package depending on it read as blocked on Android and iOS, where there is no pointer to capture. [Pull request #94](https://github.com/pleiondev/flutter3d/pull/94), open.
 - **LeanCode Marionette**: the CLI now exits quietly when the program reading its output closes the pipe, instead of dying with an unhandled error. [Pull request #164](https://github.com/leancodepl/marionette_mcp/pull/164), open.
-- **flutter_edge_ai**: a design proposal for a session that stays wedged after a generation fails, since the fix needs the session rebuilt. [Issue #882](https://github.com/DenisovAV/flutter_edge_ai/issues/882), no code yet.
+- **flutter_edge_ai**: proposal to recover a session that stops responding after generation fails. [Issue #882](https://github.com/DenisovAV/flutter_edge_ai/issues/882), open design proposal.
 
 ## Stack
 
