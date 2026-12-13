@@ -88,14 +88,14 @@ Commits since 2017, and the languages behind them.
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Ghon4&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Ghon4&theme=default">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ghon4&theme=default" alt="3,654 contributions since May 2017, a 14-day current streak, an 18-day longest streak" height="150">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Ghon4&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Ghon4&theme=default">
+  <img src="https://streak-stats.demolab.com/?user=Ghon4&theme=default" alt="3,654 contributions since May 2017, a 14-day current streak, an 18-day longest streak" height="150">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Ghon4&layout=compact&hide_title=true&langs_count=5&hide=html,cmake,c%2B%2B,css,javascript,jupyter%20notebook&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Ghon4&layout=compact&hide_title=true&langs_count=5&hide=html,cmake,c%2B%2B,css,javascript,jupyter%20notebook&theme=default">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ghon4&layout=compact&hide_title=true&langs_count=5&hide=html,cmake,c%2B%2B,css,javascript,jupyter%20notebook&theme=default" alt="Most used languages: Dart 60 percent, Python 27 percent, TypeScript 8 percent" height="150">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Ghon4&layout=compact&hide_title=true&langs_count=5&hide=html%2Ccmake%2Cc%2B%2B%2Ccss%2Cjavascript%2Cjupyter%20notebook&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Ghon4&layout=compact&hide_title=true&langs_count=5&hide=html%2Ccmake%2Cc%2B%2B%2Ccss%2Cjavascript%2Cjupyter%20notebook&theme=default">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ghon4&layout=compact&hide_title=true&langs_count=5&hide=html%2Ccmake%2Cc%2B%2B%2Ccss%2Cjavascript%2Cjupyter%20notebook&theme=default" alt="Most used languages: Dart 60 percent, Python 27 percent, TypeScript 8 percent" height="150">
 </picture>
 </p>
 
