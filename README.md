@@ -103,11 +103,12 @@ Commits since 2017, and the languages behind them.
 
 ## Upstream
 
-Thirteen changes sent upstream across eight projects I build on: three merged, seven pull requests open, two closed, one design proposal.
+Fourteen changes sent upstream across eight projects I build on: four merged, seven pull requests open, two closed, one design proposal.
 
 - **Very Good CLI**: a lock entry that could not be parsed was dropped inside a bare catch, so `packages check licenses` ran on fewer dependencies than the lock file declares; each field is now checked, and a bad entry stops the command with an error that names it. [Pull request #1858](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1858), merged.
-- **Very Good CLI**: the pubspec parsers caught everything, their own defects included, so a real bug looked like a bad file and was swallowed the same way; they now catch only what malformed input throws. [Pull request #1877](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1877), open.
+- **Very Good CLI**: the pubspec parsers caught everything, their own defects included, so a real bug looked like a bad file and was swallowed the same way; they now catch only what malformed input throws. [Pull request #1877](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1877), merged.
 - **flutter_edge_ai**: a turn that overflows the context window ends as a context limit and keeps the session, instead of leaving it refusing everything afterwards. [Pull request #1000](https://github.com/DenisovAV/flutter_edge_ai/pull/1000), merged.
+- **flutter_edge_ai**: the blocking path measures a turn with `sizeInTokens` before it calls into the engine, so a turn too long for the model's window ends as a context limit instead of aborting inside native code; the count is the turn's own text only, not the history. [Pull request #1032](https://github.com/DenisovAV/flutter_edge_ai/pull/1032), open.
 - **LiveKit Flutter SDK**: permission changes in a call now reach every participant, and permissions that stay the same stay quiet. [Pull request #1338](https://github.com/livekit/client-sdk-flutter/pull/1338), merged.
 - **LiveKit Flutter SDK**: republish a muted microphone after reconnect without restarting audio capture. [Pull request #1357](https://github.com/livekit/client-sdk-flutter/pull/1357), open.
 - **LiveKit Flutter SDK**: run the track processor outside the publish lock so a slow processor does not hold up unrelated operations. [Pull request #1358](https://github.com/livekit/client-sdk-flutter/pull/1358), open.
@@ -117,7 +118,7 @@ Thirteen changes sent upstream across eight projects I build on: three merged, s
 - **Serverpod**: a password that is set read as missing on Windows, because the variable name comes back in upper case and the config looked the key up in its own casing. [Pull request #6127](https://github.com/serverpod/serverpod/pull/6127), open and awaiting review; its checks are red on the project's own Windows runner, where the Flutter setup fails before the tests run.
 - **LLM**: the prompt and chain methods resolved their tools with a truthiness check, so an empty list fell back to the conversation's tools and one turn could not be run without them. [Pull request #2004](https://github.com/simonw/llm/pull/2004), open.
 - **pydantic-ai**: a PDF in a prompt to a Cloudflare chat model was mapped to a file part and sent to Workers AI, although the profile already said documents were unsupported. [Pull request #16471](https://github.com/pydantic/pydantic-ai/pull/16471), closed by the project's bot: issue #15904 was not assigned to me, and it asks for an assignment before a pull request.
-- **flutter_edge_ai**: proposal to recover a session that stops responding after generation fails. [Issue #882](https://github.com/DenisovAV/flutter_edge_ai/issues/882), open design proposal.
+- **flutter_edge_ai**: proposal to recover a session that stops responding after generation fails. [Issue #882](https://github.com/DenisovAV/flutter_edge_ai/issues/882), open design proposal; the blocking-path guard the maintainer asked for is #1032.
 
 ## Writing
 
