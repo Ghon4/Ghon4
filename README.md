@@ -103,7 +103,7 @@ Commits since 2017, and the languages behind them.
 
 ## Upstream
 
-Sixteen changes sent upstream across eight projects I build on: eight merged, four pull requests open, three closed, one design proposal.
+Sixteen changes sent upstream across eight projects I build on: eight merged, four pull requests open, four closed, one of them a design proposal.
 
 - **Very Good CLI**: a lock entry that could not be parsed was dropped inside a bare catch, so `packages check licenses` ran on fewer dependencies than the lock file declares; each field is now checked, and a bad entry stops the command with an error that names it. [Pull request #1858](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1858), merged.
 - **Very Good CLI**: the pubspec parsers caught everything, their own defects included, so a real bug looked like a bad file and was swallowed the same way; they now catch only what malformed input throws. [Pull request #1877](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1877), merged.
@@ -120,7 +120,7 @@ Sixteen changes sent upstream across eight projects I build on: eight merged, fo
 - **Serverpod**: on Windows every environment variable name comes back in upper case, so `SERVERPOD_PASSWORD_database` produced the key `DATABASE` and the `database` password was never found, even though it had just been set. The map the passwords are collected in now compares keys without case on Windows, so a value lands under the spelling it was set with and a lookup by the config's spelling finds it, while Linux and macOS compare exactly as before; the maintainer asked for that in place of the first version's list of known keys, and it went in after a rebase and a changelog entry. [Pull request #6127](https://github.com/serverpod/serverpod/pull/6127), merged 23 Dec.
 - **LLM**: the prompt and chain methods resolved their tools with a truthiness check, so an empty list fell back to the conversation's tools and one turn could not be run without them. [Pull request #2004](https://github.com/simonw/llm/pull/2004), open.
 - **pydantic-ai**: a PDF in a prompt to a Cloudflare chat model was mapped to a file part and sent to Workers AI, although the profile already said documents were unsupported. [Pull request #16471](https://github.com/pydantic/pydantic-ai/pull/16471), closed by the project's bot: issue #15904 was not assigned to me, and it asks for an assignment before a pull request.
-- **flutter_edge_ai**: proposal to recover a session that stops responding after generation fails. [Issue #882](https://github.com/DenisovAV/flutter_edge_ai/issues/882), open design proposal; the blocking-path guard the maintainer asked for is #1032.
+- **flutter_edge_ai**: proposal to recover a session that stops responding after generation fails. [Issue #882](https://github.com/DenisovAV/flutter_edge_ai/issues/882), closed on 21 Dec when the iOS half shipped in 1.4.0; the blocking-path guard the maintainer asked for is #1032.
 
 ## Writing
 
