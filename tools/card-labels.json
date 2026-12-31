@@ -1,0 +1,7 @@
+{
+  "livekit/client-sdk-flutter": "livekit",
+  "VeryGoodOpenSource/very_good_cli": "very_good_cli",
+  "leancodepl/marionette_mcp": "marionette_mcp",
+  "serverpod/serverpod": "serverpod",
+  "DenisovAV/flutter_edge_ai": "flutter_edge_ai"
+}
