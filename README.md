@@ -95,15 +95,21 @@ Commits since 2017, and the languages behind them.
   <img src="https://streak-stats.demolab.com/?user=Ghon4&theme=default" alt="4,015 contributions since May 2017, an 18-day current streak, an 18-day longest streak" height="150">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Ghon4&layout=compact&hide_title=true&langs_count=5&hide=html%2Ccmake%2Cc%2B%2B%2Ccss%2Cjavascript%2Cjupyter%20notebook&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Ghon4&layout=compact&hide_title=true&langs_count=5&hide=html%2Ccmake%2Cc%2B%2B%2Ccss%2Cjavascript%2Cjupyter%20notebook&theme=default">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ghon4&layout=compact&hide_title=true&langs_count=5&hide=html%2Ccmake%2Cc%2B%2B%2Ccss%2Cjavascript%2Cjupyter%20notebook&theme=default" alt="Most used languages: Dart 63 percent, Python 25 percent, TypeScript 7 percent" height="150">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg">
+  <img src="assets/languages-light.svg" alt="Most used languages across my public repositories" height="150">
 </picture>
 </p>
 
 ## Upstream
 
-Sixteen changes sent upstream across eight projects I build on: eight merged, four pull requests open, four closed, one of them a design proposal.
+Changes I have sent upstream across the projects I build on, merged, open and closed, plus a design proposal on an issue rather than a pull request.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/upstream-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/upstream-light.svg">
+  <img src="assets/upstream-light.svg" alt="Merged pull requests sent to projects I do not own, with the projects they landed in" width="100%">
+</picture>
 
 - **Very Good CLI**: a lock entry that could not be parsed was dropped inside a bare catch, so `packages check licenses` ran on fewer dependencies than the lock file declares; each field is now checked, and a bad entry stops the command with an error that names it. [Pull request #1858](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1858), merged.
 - **Very Good CLI**: the pubspec parsers caught everything, their own defects included, so a real bug looked like a bad file and was swallowed the same way; they now catch only what malformed input throws. [Pull request #1877](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1877), merged.

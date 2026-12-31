@@ -1,0 +1,60 @@
+name: Profile cards
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build the upstream card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 tools/oss_card.py --variant upstream --theme dark \
+            --labels tools/card-labels.json \
+            --out assets/upstream-dark.svg \
+            --snapshot-out "$RUNNER_TEMP/upstream.json"
+          python3 tools/oss_card.py --variant upstream --theme light \
+            --labels tools/card-labels.json \
+            --out assets/upstream-light.svg \
+            --snapshot-in "$RUNNER_TEMP/upstream.json"
+
+      - name: Build the languages card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 tools/oss_card.py --variant languages --theme dark \
+            --out assets/languages-dark.svg \
+            --snapshot-out "$RUNNER_TEMP/languages.json"
+          python3 tools/oss_card.py --variant languages --theme light \
+            --out assets/languages-light.svg \
+            --snapshot-in "$RUNNER_TEMP/languages.json"
+
+      - name: Commit only when a card actually changed
+        run: |
+          cards="assets/upstream-dark.svg assets/upstream-light.svg assets/languages-dark.svg assets/languages-light.svg"
+          if git diff --quiet -- $cards; then
+            echo "no card changed, nothing to commit"
+            exit 0
+          fi
+          git config user.name "Mohamed Ghoniem"
+          git config user.email "mohamed.maher.ghoniem@gmail.com"
+          git add $cards
+          git commit -m "Refresh the profile cards"
+          git push
