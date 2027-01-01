@@ -4,7 +4,7 @@
 @keyframes arw{0%,5%{transform:translateX(0)}10%{transform:translateX(8px)}17%{transform:translateX(0)}100%{transform:translateX(0)}}
 @keyframes num{0%,6%{opacity:1}11%{opacity:.6}19%{opacity:1}100%{opacity:1}}
 @keyframes bdr{0%,5%{opacity:0}10%{opacity:.8}21%{opacity:0}100%{opacity:0}}
-@keyframes chipr{0%,7%{stroke:#C5DBCC;fill:#DCEEE3}11%{stroke:#166534;fill:#166534;fill-opacity:.13}20%{stroke:#C5DBCC;fill:#DCEEE3;fill-opacity:1}100%{stroke:#C5DBCC;fill:#DCEEE3;fill-opacity:1}}
+@keyframes chipr{0%,7%{stroke:#C2CEDD;fill:#E3E9F1}11%{stroke:#0550AE;fill:#0550AE;fill-opacity:.13}20%{stroke:#C2CEDD;fill:#E3E9F1;fill-opacity:1}100%{stroke:#C2CEDD;fill:#E3E9F1;fill-opacity:1}}
 .ch{animation:chipr 9s ease-in-out infinite}
 .c2{animation-delay:.09s}.c3{animation-delay:.18s}.c4{animation-delay:.27s}
 @keyframes draw{0%,6%{stroke-dashoffset:44}22%,88%{stroke-dashoffset:0}100%{stroke-dashoffset:44}}
@@ -22,29 +22,29 @@
 </style>
 <defs>
 <clipPath id="cc"><rect x="0" y="0" width="1200" height="212" rx="18"/></clipPath>
-<linearGradient id="swg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#166534" stop-opacity="0"/><stop offset="0.72" stop-color="#166534" stop-opacity="0.18"/><stop offset="1" stop-color="#166534" stop-opacity="0"/></linearGradient>
-<linearGradient id="sgl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#166534" stop-opacity="0"/><stop offset="0.3" stop-color="#166534" stop-opacity="0.7"/><stop offset="0.75" stop-color="#166534" stop-opacity="0.28"/><stop offset="1" stop-color="#166534" stop-opacity="0"/></linearGradient>
-<linearGradient id="swv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7FCF8" stop-opacity="1"/><stop offset="0.62" stop-color="#F7FCF8" stop-opacity="0.75"/><stop offset="1" stop-color="#F7FCF8" stop-opacity="0.18"/></linearGradient>
+<linearGradient id="swg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0550AE" stop-opacity="0"/><stop offset="0.72" stop-color="#0550AE" stop-opacity="0.18"/><stop offset="1" stop-color="#0550AE" stop-opacity="0"/></linearGradient>
+<linearGradient id="sgl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0550AE" stop-opacity="0"/><stop offset="0.3" stop-color="#0550AE" stop-opacity="0.7"/><stop offset="0.75" stop-color="#0550AE" stop-opacity="0.28"/><stop offset="1" stop-color="#0550AE" stop-opacity="0"/></linearGradient>
+<linearGradient id="swv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6F8FC" stop-opacity="1"/><stop offset="0.62" stop-color="#F6F8FC" stop-opacity="0.75"/><stop offset="1" stop-color="#F6F8FC" stop-opacity="0.18"/></linearGradient>
 <mask id="swm"><rect x="-500" y="0" width="500" height="212" fill="url(#swv)"/></mask>
 </defs>
-<rect x="0.75" y="0.75" width="1198.5" height="210.5" rx="18" fill="#F7FCF8" stroke="#C5DBCC" stroke-width="1.5"/>
-<text class="nm" x="34" y="52" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#166534">02</text>
-<text x="34" y="100" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.4" fill="#0F2418">Al Rajhi Takaful</text>
-<text x="34" y="132" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#46604F">Insurance app: policies, claims and digital services. 8+ modules, 1M+ downloads.</text>
-<rect class="ch c1" x="34" y="164" width="77" height="29" rx="14" fill="#DCEEE3" stroke="#C5DBCC" stroke-width="1"/><text x="72" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#46604F" text-anchor="middle">Flutter</text><rect class="ch c2" x="119" y="164" width="55" height="29" rx="14" fill="#DCEEE3" stroke="#C5DBCC" stroke-width="1"/><text x="147" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#46604F" text-anchor="middle">BLoC</text><rect class="ch c3" x="182" y="164" width="157" height="29" rx="14" fill="#DCEEE3" stroke="#C5DBCC" stroke-width="1"/><text x="261" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#46604F" text-anchor="middle">Clean Architecture</text>
-<rect x="700" y="76" width="400" height="120" rx="14" fill="#DCEEE3" stroke="#C5DBCC" stroke-width="1.5"/>
-<path d="M1032,88 V184" stroke="#C5DBCC" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
-<g class="sr"><rect x="1046.0" y="118" width="3" height="26" fill="#5D7A68" opacity="0.55"/><rect x="1052.4" y="118" width="1.5" height="26" fill="#5D7A68" opacity="0.55"/><rect x="1057.3" y="118" width="2" height="26" fill="#5D7A68" opacity="0.55"/><rect x="1062.7" y="118" width="1.5" height="26" fill="#5D7A68" opacity="0.55"/><rect x="1067.6" y="118" width="3" height="26" fill="#5D7A68" opacity="0.55"/><rect x="1074.0" y="118" width="1.5" height="26" fill="#5D7A68" opacity="0.55"/><rect x="1078.9" y="118" width="2" height="26" fill="#5D7A68" opacity="0.55"/><rect x="1084.3" y="118" width="1.5" height="26" fill="#5D7A68" opacity="0.55"/></g>
-<circle cx="727" cy="116.5" r="3.5" fill="#166534" opacity="0.7"/>
-<rect class="rl r1" x="742" y="112" width="206" height="9" rx="4.5" fill="#5D7A68" opacity="0.5"/>
-<circle cx="727" cy="140.5" r="3.5" fill="#166534" opacity="0.7"/>
-<rect class="rl r2" x="742" y="136" width="166" height="9" rx="4.5" fill="#5D7A68" opacity="0.5"/>
-<circle cx="727" cy="164.5" r="3.5" fill="#166534" opacity="0.7"/>
-<rect class="rl r3" x="742" y="160" width="126" height="9" rx="4.5" fill="#5D7A68" opacity="0.5"/>
-<circle cx="984" cy="136" r="27" fill="#166534" fill-opacity="0.14" stroke="#166534" stroke-opacity="0.6" stroke-width="2"/>
-<path class="ck" d="M972,137 L980,146 L997,127" fill="none" stroke="#166534" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0.75" y="0.75" width="1198.5" height="210.5" rx="18" fill="#F6F8FC" stroke="#C2CEDD" stroke-width="1.5"/>
+<text class="nm" x="34" y="52" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#0550AE">02</text>
+<text x="34" y="100" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.4" fill="#0B1220">Al Rajhi Takaful</text>
+<text x="34" y="132" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#46566E">Insurance app: policies, claims and digital services. 8+ modules, 1M+ downloads.</text>
+<rect class="ch c1" x="34" y="164" width="77" height="29" rx="14" fill="#E3E9F1" stroke="#C2CEDD" stroke-width="1"/><text x="72" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#46566E" text-anchor="middle">Flutter</text><rect class="ch c2" x="119" y="164" width="55" height="29" rx="14" fill="#E3E9F1" stroke="#C2CEDD" stroke-width="1"/><text x="147" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#46566E" text-anchor="middle">BLoC</text><rect class="ch c3" x="182" y="164" width="157" height="29" rx="14" fill="#E3E9F1" stroke="#C2CEDD" stroke-width="1"/><text x="261" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#46566E" text-anchor="middle">Clean Architecture</text>
+<rect x="700" y="76" width="400" height="120" rx="14" fill="#E3E9F1" stroke="#C2CEDD" stroke-width="1.5"/>
+<path d="M1032,88 V184" stroke="#C2CEDD" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
+<g class="sr"><rect x="1046.0" y="118" width="3" height="26" fill="#64748B" opacity="0.55"/><rect x="1052.4" y="118" width="1.5" height="26" fill="#64748B" opacity="0.55"/><rect x="1057.3" y="118" width="2" height="26" fill="#64748B" opacity="0.55"/><rect x="1062.7" y="118" width="1.5" height="26" fill="#64748B" opacity="0.55"/><rect x="1067.6" y="118" width="3" height="26" fill="#64748B" opacity="0.55"/><rect x="1074.0" y="118" width="1.5" height="26" fill="#64748B" opacity="0.55"/><rect x="1078.9" y="118" width="2" height="26" fill="#64748B" opacity="0.55"/><rect x="1084.3" y="118" width="1.5" height="26" fill="#64748B" opacity="0.55"/></g>
+<circle cx="727" cy="116.5" r="3.5" fill="#0550AE" opacity="0.7"/>
+<rect class="rl r1" x="742" y="112" width="206" height="9" rx="4.5" fill="#64748B" opacity="0.5"/>
+<circle cx="727" cy="140.5" r="3.5" fill="#0550AE" opacity="0.7"/>
+<rect class="rl r2" x="742" y="136" width="166" height="9" rx="4.5" fill="#64748B" opacity="0.5"/>
+<circle cx="727" cy="164.5" r="3.5" fill="#0550AE" opacity="0.7"/>
+<rect class="rl r3" x="742" y="160" width="126" height="9" rx="4.5" fill="#64748B" opacity="0.5"/>
+<circle cx="984" cy="136" r="27" fill="#0550AE" fill-opacity="0.14" stroke="#0550AE" stroke-opacity="0.6" stroke-width="2"/>
+<path class="ck" d="M972,137 L980,146 L997,127" fill="none" stroke="#0550AE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 
-<text class="ar" x="1136" y="104" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" fill="#166534" fill-opacity="0.9">&#8594;</text>
-<rect class="gl" x="0" y="0" width="1200" height="212" rx="18" fill="none" stroke="#166534" stroke-width="1.5" opacity="0"/>
+<text class="ar" x="1136" y="104" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" fill="#0550AE" fill-opacity="0.9">&#8594;</text>
+<rect class="gl" x="0" y="0" width="1200" height="212" rx="18" fill="none" stroke="#0550AE" stroke-width="1.5" opacity="0"/>
 <g clip-path="url(#cc)"><g transform="skewX(-12)"><rect class="sw" x="-500" y="0" width="330" height="212" fill="url(#swg)" mask="url(#swm)"/><rect class="sw" x="-172" y="0" width="1.6" height="212" fill="url(#sgl)"/></g></g>
 </svg>

@@ -4,7 +4,7 @@
 @keyframes arw{0%,5%{transform:translateX(0)}10%{transform:translateX(8px)}17%{transform:translateX(0)}100%{transform:translateX(0)}}
 @keyframes num{0%,6%{opacity:1}11%{opacity:.6}19%{opacity:1}100%{opacity:1}}
 @keyframes bdr{0%,5%{opacity:0}10%{opacity:.8}21%{opacity:0}100%{opacity:0}}
-@keyframes chipr{0%,7%{stroke:#2C5540;fill:#152E21}11%{stroke:#4ADE80;fill:#4ADE80;fill-opacity:.13}20%{stroke:#2C5540;fill:#152E21;fill-opacity:1}100%{stroke:#2C5540;fill:#152E21;fill-opacity:1}}
+@keyframes chipr{0%,7%{stroke:#2B3752;fill:#232F47}11%{stroke:#3FB950;fill:#3FB950;fill-opacity:.13}20%{stroke:#2B3752;fill:#232F47;fill-opacity:1}100%{stroke:#2B3752;fill:#232F47;fill-opacity:1}}
 .ch{animation:chipr 9s ease-in-out infinite}
 .c2{animation-delay:.09s}.c3{animation-delay:.18s}.c4{animation-delay:.27s}
 @keyframes kick{0%,6%{transform:translate(0,0);opacity:1}14%{transform:translate(20px,-16px);opacity:1}24%{transform:translate(140px,-54px)}34%{transform:translate(262px,-10px)}40%,84%{transform:translate(268px,0);opacity:1}88%{transform:translate(268px,0);opacity:0}90%{transform:translate(0,0);opacity:0}94%,100%{transform:translate(0,0);opacity:1}}
@@ -23,32 +23,32 @@
 </style>
 <defs>
 <clipPath id="cc"><rect x="0" y="0" width="1200" height="212" rx="18"/></clipPath>
-<linearGradient id="swg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4ADE80" stop-opacity="0"/><stop offset="0.72" stop-color="#4ADE80" stop-opacity="0.18"/><stop offset="1" stop-color="#4ADE80" stop-opacity="0"/></linearGradient>
-<linearGradient id="sgl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4ADE80" stop-opacity="0"/><stop offset="0.3" stop-color="#4ADE80" stop-opacity="0.7"/><stop offset="0.75" stop-color="#4ADE80" stop-opacity="0.28"/><stop offset="1" stop-color="#4ADE80" stop-opacity="0"/></linearGradient>
-<linearGradient id="swv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7F5EC" stop-opacity="1"/><stop offset="0.62" stop-color="#E7F5EC" stop-opacity="0.75"/><stop offset="1" stop-color="#E7F5EC" stop-opacity="0.18"/></linearGradient>
+<linearGradient id="swg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3FB950" stop-opacity="0"/><stop offset="0.72" stop-color="#3FB950" stop-opacity="0.18"/><stop offset="1" stop-color="#3FB950" stop-opacity="0"/></linearGradient>
+<linearGradient id="sgl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FB950" stop-opacity="0"/><stop offset="0.3" stop-color="#3FB950" stop-opacity="0.7"/><stop offset="0.75" stop-color="#3FB950" stop-opacity="0.28"/><stop offset="1" stop-color="#3FB950" stop-opacity="0"/></linearGradient>
+<linearGradient id="swv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9EFF9" stop-opacity="1"/><stop offset="0.62" stop-color="#E9EFF9" stop-opacity="0.75"/><stop offset="1" stop-color="#E9EFF9" stop-opacity="0.18"/></linearGradient>
 <mask id="swm"><rect x="-500" y="0" width="500" height="212" fill="url(#swv)"/></mask>
 </defs>
-<rect x="0.75" y="0.75" width="1198.5" height="210.5" rx="18" fill="#10241A" stroke="#22442F" stroke-width="1.5"/>
-<text class="nm" x="34" y="52" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#4ADE80">03</text>
-<text x="34" y="100" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.4" fill="#E7F5EC">InGame</text>
-<text x="34" y="132" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#A3C2AE">Gamified football platform built for Openner.vc.</text>
-<rect class="ch c1" x="34" y="164" width="77" height="29" rx="14" fill="#152E21" stroke="#2C5540" stroke-width="1"/><text x="72" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#A3C2AE" text-anchor="middle">Flutter</text><rect class="ch c2" x="119" y="164" width="55" height="29" rx="14" fill="#152E21" stroke="#2C5540" stroke-width="1"/><text x="147" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#A3C2AE" text-anchor="middle">Dart</text>
-<rect x="700" y="76" width="400" height="120" rx="14" fill="#152E21" stroke="#22442F" stroke-width="1.5"/>
-<path d="M900,88 V184" stroke="#2C5540" stroke-width="1.5"/>
-<circle cx="900" cy="136" r="18" fill="none" stroke="#2C5540" stroke-width="1.5"/>
-<rect x="986" y="102" width="60" height="68" fill="none" stroke="#2C5540" stroke-width="1.5"/>
-<rect x="722" y="102" width="60" height="68" fill="none" stroke="#2C5540" stroke-width="1.5"/>
-<g class="gn"><rect x="1046" y="106" width="40" height="60" rx="4" fill="none" stroke="#4ADE80" stroke-opacity="0.55" stroke-width="1.5"/>
-<path d="M1056,106 V166" stroke="#4ADE80" stroke-opacity="0.35" stroke-width="1"/>
-<path d="M1066,106 V166" stroke="#4ADE80" stroke-opacity="0.35" stroke-width="1"/>
-<path d="M1076,106 V166" stroke="#4ADE80" stroke-opacity="0.35" stroke-width="1"/>
+<rect x="0.75" y="0.75" width="1198.5" height="210.5" rx="18" fill="#1A2337" stroke="#3F4F70" stroke-width="1.5"/>
+<text class="nm" x="34" y="52" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#3FB950">03</text>
+<text x="34" y="100" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.4" fill="#E9EFF9">InGame</text>
+<text x="34" y="132" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#AAB7CD">Gamified football platform built for Openner.vc.</text>
+<rect class="ch c1" x="34" y="164" width="77" height="29" rx="14" fill="#232F47" stroke="#2B3752" stroke-width="1"/><text x="72" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#AAB7CD" text-anchor="middle">Flutter</text><rect class="ch c2" x="119" y="164" width="55" height="29" rx="14" fill="#232F47" stroke="#2B3752" stroke-width="1"/><text x="147" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#AAB7CD" text-anchor="middle">Dart</text>
+<rect x="700" y="76" width="400" height="120" rx="14" fill="#232F47" stroke="#3F4F70" stroke-width="1.5"/>
+<path d="M900,88 V184" stroke="#2B3752" stroke-width="1.5"/>
+<circle cx="900" cy="136" r="18" fill="none" stroke="#2B3752" stroke-width="1.5"/>
+<rect x="986" y="102" width="60" height="68" fill="none" stroke="#2B3752" stroke-width="1.5"/>
+<rect x="722" y="102" width="60" height="68" fill="none" stroke="#2B3752" stroke-width="1.5"/>
+<g class="gn"><rect x="1046" y="106" width="40" height="60" rx="4" fill="none" stroke="#3FB950" stroke-opacity="0.55" stroke-width="1.5"/>
+<path d="M1056,106 V166" stroke="#3FB950" stroke-opacity="0.35" stroke-width="1"/>
+<path d="M1066,106 V166" stroke="#3FB950" stroke-opacity="0.35" stroke-width="1"/>
+<path d="M1076,106 V166" stroke="#3FB950" stroke-opacity="0.35" stroke-width="1"/>
 </g>
-<circle class="s1" cx="832" cy="178" r="3.5" fill="#4ADE80"/>
-<circle class="s2" cx="848" cy="178" r="3.5" fill="#4ADE80"/>
-<circle class="s3" cx="864" cy="178" r="3.5" fill="#4ADE80"/>
-<g class="bl"><circle cx="742" cy="136" r="8" fill="#4ADE80"/><circle cx="742" cy="136" r="3" fill="#10241A" opacity="0.85"/></g>
+<circle class="s1" cx="832" cy="178" r="3.5" fill="#3FB950"/>
+<circle class="s2" cx="848" cy="178" r="3.5" fill="#3FB950"/>
+<circle class="s3" cx="864" cy="178" r="3.5" fill="#3FB950"/>
+<g class="bl"><circle cx="742" cy="136" r="8" fill="#3FB950"/><circle cx="742" cy="136" r="3" fill="#1A2337" opacity="0.85"/></g>
 
-<text class="ar" x="1136" y="104" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" fill="#4ADE80" fill-opacity="0.9">&#8594;</text>
-<rect class="gl" x="0" y="0" width="1200" height="212" rx="18" fill="none" stroke="#4ADE80" stroke-width="1.5" opacity="0"/>
+<text class="ar" x="1136" y="104" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" fill="#3FB950" fill-opacity="0.9">&#8594;</text>
+<rect class="gl" x="0" y="0" width="1200" height="212" rx="18" fill="none" stroke="#3FB950" stroke-width="1.5" opacity="0"/>
 <g clip-path="url(#cc)"><g transform="skewX(-12)"><rect class="sw" x="-500" y="0" width="330" height="212" fill="url(#swg)" mask="url(#swm)"/><rect class="sw" x="-172" y="0" width="1.6" height="212" fill="url(#sgl)"/></g></g>
 </svg>

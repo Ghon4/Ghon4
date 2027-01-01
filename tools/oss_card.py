@@ -84,22 +84,22 @@ def advance(value, size, weight=None):
 
 THEMES = {
     "dark": {
-        "ground": "#10241A",
-        "border": "#22442F",
-        "text": "#E7F5EC",
-        "secondary": "#A3C2AE",
-        "muted": "#7F9C8B",
-        "accent": "#4ADE80",
-        "track": "#152E21",
+        "ground": "#1A2337",
+        "border": "#3F4F70",
+        "text": "#E9EFF9",
+        "secondary": "#AAB7CD",
+        "muted": "#8C9AB4",
+        "accent": "#58A6FF",
+        "track": "#232F47",
     },
     "light": {
-        "ground": "#F7FCF8",
-        "border": "#C5DBCC",
-        "text": "#0F2418",
-        "secondary": "#46604F",
-        "muted": "#526E5C",
-        "accent": "#15803D",
-        "track": "#E8F4EC",
+        "ground": "#F6F8FC",
+        "border": "#C2CEDD",
+        "text": "#0B1220",
+        "secondary": "#46566E",
+        "muted": "#5A6B82",
+        "accent": "#0969DA",
+        "track": "#EEF2F8",
     },
 }
 
