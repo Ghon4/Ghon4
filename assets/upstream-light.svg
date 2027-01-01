@@ -7,9 +7,9 @@
 <line x1="300" y1="42" x2="300" y2="176" stroke="#D7DEE8" stroke-width="1"/>
 <text x="336" y="96" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#0B1220">22</text>
 <text x="392" y="96" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#475569">opened</text>
-<text x="336" y="134" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#0B1220">10</text>
+<text x="336" y="134" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#0B1220">9</text>
 <text x="392" y="134" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#475569">open</text>
-<text x="336" y="172" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#0B1220">4</text>
+<text x="336" y="172" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#0B1220">5</text>
 <text x="392" y="172" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#475569">closed</text>
 <text x="528" y="96" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#475569">flutter_edge_ai</text>
 <text x="698.2" y="96" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" text-anchor="end" fill="#0B1220">3</text>
