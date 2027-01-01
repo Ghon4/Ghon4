@@ -6,7 +6,7 @@
 
 I build and ship production mobile apps end to end: Flutter first, with native iOS and Android where the platform calls for it, clean modular architecture, and release pipelines measured in minutes instead of days. Lately the same care goes into AI systems: retrieval that cites the sources behind an answer, an agent that cannot act without a person, and an on-device path that keeps the text on the phone.
 
-Senior Software Engineer at **Al Rajhi Takaful** in Cairo, shipping policy, claims and digital-service modules in an insurance app with 1.1M+ downloads and 20K+ ratings. Open to senior Flutter and AI engineering roles, remote or relocating.
+Senior Software Engineer at **Al Rajhi Takaful** in Cairo, shipping policy, claims and digital-service modules in an insurance app with 1.1M+ downloads and 75K+ ratings. Open to senior Flutter and AI engineering roles, remote or relocating.
 
 [**Portfolio**](https://ghon4.github.io/) &nbsp;·&nbsp; [**AI portfolio**](https://ghon4.github.io/ai-projects/) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/mohamed-ghoniem/) &nbsp;·&nbsp; [**Email**](mailto:mohamed.maher.ghoniem@gmail.com)
 
@@ -15,7 +15,7 @@ Senior Software Engineer at **Al Rajhi Takaful** in Cairo, shipping policy, clai
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
-  <img src="assets/stats-light.svg" alt="7+ years, 10+ production apps, 1.1M+ combined downloads, 4.3 average rating from 20K+ reviews" width="100%">
+  <img src="assets/stats-light.svg" alt="7+ years, 10+ production apps, 1.1M+ combined downloads, 4.5 average rating from 75K+ reviews" width="100%">
 </picture>
 
 ## Selected work
