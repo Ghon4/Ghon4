@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="150" viewBox="0 0 495 150" role="img" aria-label="Most used languages: Dart 54 percent, Python 35 percent, TypeScript 6 percent, Java 3 percent, Swift 1 percent">
-<rect x="0.75" y="0.75" width="493.5" height="148.5" rx="18" fill="#FFFFFF" stroke="#D7DEE8" stroke-width="1.5"/>
-<text x="22" y="26" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.6" fill="#0284C7">LANGUAGES</text>
-<rect x="22" y="33" width="30" height="3" rx="1.5" fill="#0284C7"/>
-<text x="22" y="58.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#475569">Dart</text>
-<rect x="132" y="54" width="250" height="4" rx="2" fill="#EDF1F6"/>
-<rect x="132" y="54" width="250.0" height="4" rx="2" fill="#0284C7" opacity="1.0"/>
-<text x="473" y="58.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="end" fill="#0B1220">54%</text>
-<text x="22" y="77.5" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#475569">Python</text>
-<rect x="132" y="73" width="250" height="4" rx="2" fill="#EDF1F6"/>
-<rect x="132" y="73" width="162.0" height="4" rx="2" fill="#0284C7" opacity="0.85"/>
-<text x="473" y="77.5" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="end" fill="#0B1220">35%</text>
-<text x="22" y="97.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#475569">TypeScript</text>
-<rect x="132" y="93" width="250" height="4" rx="2" fill="#EDF1F6"/>
-<rect x="132" y="93" width="27.8" height="4" rx="2" fill="#0284C7" opacity="0.7"/>
-<text x="473" y="97.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="end" fill="#0B1220">6%</text>
-<text x="22" y="116.5" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#475569">Java</text>
-<rect x="132" y="112" width="250" height="4" rx="2" fill="#EDF1F6"/>
-<rect x="132" y="112" width="13.9" height="4" rx="2" fill="#0284C7" opacity="0.55"/>
-<text x="473" y="116.5" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="end" fill="#0B1220">3%</text>
-<text x="22" y="136.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#475569">Swift</text>
-<rect x="132" y="132" width="250" height="4" rx="2" fill="#EDF1F6"/>
-<rect x="132" y="132" width="4.6" height="4" rx="2" fill="#0284C7" opacity="0.4"/>
-<text x="473" y="136.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="end" fill="#0B1220">1%</text>
+<rect x="0.75" y="0.75" width="493.5" height="148.5" rx="18" fill="#F7FCF8" stroke="#C5DBCC" stroke-width="1.5"/>
+<text x="22" y="26" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.6" fill="#15803D">LANGUAGES</text>
+<rect x="22" y="33" width="30" height="3" rx="1.5" fill="#15803D"/>
+<text x="22" y="58.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#46604F">Dart</text>
+<rect x="132" y="54" width="250" height="4" rx="2" fill="#E8F4EC"/>
+<rect x="132" y="54" width="250.0" height="4" rx="2" fill="#15803D" opacity="1.0"/>
+<text x="473" y="58.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="end" fill="#0F2418">54%</text>
+<text x="22" y="77.5" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#46604F">Python</text>
+<rect x="132" y="73" width="250" height="4" rx="2" fill="#E8F4EC"/>
+<rect x="132" y="73" width="162.0" height="4" rx="2" fill="#15803D" opacity="0.85"/>
+<text x="473" y="77.5" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="end" fill="#0F2418">35%</text>
+<text x="22" y="97.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#46604F">TypeScript</text>
+<rect x="132" y="93" width="250" height="4" rx="2" fill="#E8F4EC"/>
+<rect x="132" y="93" width="27.8" height="4" rx="2" fill="#15803D" opacity="0.7"/>
+<text x="473" y="97.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="end" fill="#0F2418">6%</text>
+<text x="22" y="116.5" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#46604F">Java</text>
+<rect x="132" y="112" width="250" height="4" rx="2" fill="#E8F4EC"/>
+<rect x="132" y="112" width="13.9" height="4" rx="2" fill="#15803D" opacity="0.55"/>
+<text x="473" y="116.5" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="end" fill="#0F2418">3%</text>
+<text x="22" y="136.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#46604F">Swift</text>
+<rect x="132" y="132" width="250" height="4" rx="2" fill="#E8F4EC"/>
+<rect x="132" y="132" width="4.6" height="4" rx="2" fill="#15803D" opacity="0.4"/>
+<text x="473" y="136.0" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" text-anchor="end" fill="#0F2418">1%</text>
 </svg>

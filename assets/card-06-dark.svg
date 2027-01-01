@@ -4,7 +4,7 @@
 @keyframes arw{0%,5%{transform:translateX(0)}10%{transform:translateX(8px)}17%{transform:translateX(0)}100%{transform:translateX(0)}}
 @keyframes num{0%,6%{opacity:1}11%{opacity:.6}19%{opacity:1}100%{opacity:1}}
 @keyframes bdr{0%,5%{opacity:0}10%{opacity:.8}21%{opacity:0}100%{opacity:0}}
-@keyframes chipr{0%,7%{stroke:#2C3D57;fill:#1B2739}11%{stroke:#34D399;fill:#34D399;fill-opacity:.13}20%{stroke:#2C3D57;fill:#1B2739;fill-opacity:1}100%{stroke:#2C3D57;fill:#1B2739;fill-opacity:1}}
+@keyframes chipr{0%,7%{stroke:#2C5540;fill:#152E21}11%{stroke:#2DD4BF;fill:#2DD4BF;fill-opacity:.13}20%{stroke:#2C5540;fill:#152E21;fill-opacity:1}100%{stroke:#2C5540;fill:#152E21;fill-opacity:1}}
 .ch{animation:chipr 9s ease-in-out infinite}
 .c2{animation-delay:.09s}.c3{animation-delay:.18s}.c4{animation-delay:.27s}
 @keyframes step{0%,10%{transform:translateY(0)}16%,34%{transform:translateY(24px)}40%,58%{transform:translateY(48px)}64%,86%{transform:translateY(24px)}92%,100%{transform:translateY(0)}}
@@ -17,29 +17,29 @@
 </style>
 <defs>
 <clipPath id="cc"><rect x="0" y="0" width="1200" height="212" rx="18"/></clipPath>
-<linearGradient id="swg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34D399" stop-opacity="0"/><stop offset="0.72" stop-color="#34D399" stop-opacity="0.18"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/></linearGradient>
-<linearGradient id="sgl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34D399" stop-opacity="0"/><stop offset="0.3" stop-color="#34D399" stop-opacity="0.7"/><stop offset="0.75" stop-color="#34D399" stop-opacity="0.28"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/></linearGradient>
-<linearGradient id="swv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/><stop offset="0.62" stop-color="#FFFFFF" stop-opacity="0.75"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.18"/></linearGradient>
+<linearGradient id="swg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2DD4BF" stop-opacity="0"/><stop offset="0.72" stop-color="#2DD4BF" stop-opacity="0.18"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/></linearGradient>
+<linearGradient id="sgl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2DD4BF" stop-opacity="0"/><stop offset="0.3" stop-color="#2DD4BF" stop-opacity="0.7"/><stop offset="0.75" stop-color="#2DD4BF" stop-opacity="0.28"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/></linearGradient>
+<linearGradient id="swv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7F5EC" stop-opacity="1"/><stop offset="0.62" stop-color="#E7F5EC" stop-opacity="0.75"/><stop offset="1" stop-color="#E7F5EC" stop-opacity="0.18"/></linearGradient>
 <mask id="swm"><rect x="-500" y="0" width="500" height="212" fill="url(#swv)"/></mask>
 </defs>
-<rect x="0.75" y="0.75" width="1198.5" height="210.5" rx="18" fill="#151E2E" stroke="#26334A" stroke-width="1.5"/>
-<text class="nm" x="34" y="52" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#34D399">06</text>
-<text x="34" y="100" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.4" fill="#F1F5F9">Document chat</text>
-<text x="34" y="132" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#9AA9BE">Answers only from its documents, with the chunks behind each answer, or refuses.</text>
-<text x="34" y="154" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#9AA9BE">53/53 eval questions.</text>
-<rect class="ch c1" x="34" y="164" width="86" height="29" rx="14" fill="#1B2739" stroke="#2C3D57" stroke-width="1"/><text x="77" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#9AA9BE" text-anchor="middle">FastAPI</text><rect class="ch c2" x="135" y="164" width="94" height="29" rx="14" fill="#1B2739" stroke="#2C3D57" stroke-width="1"/><text x="182" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#9AA9BE" text-anchor="middle">pgvector</text><rect class="ch c3" x="244" y="164" width="62" height="29" rx="14" fill="#1B2739" stroke="#2C3D57" stroke-width="1"/><text x="275" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#9AA9BE" text-anchor="middle">Neon</text>
-<path d="M714,76 H1072 L1100,104 V182 A14,14 0 0 1 1086,196 H714 A14,14 0 0 1 700,182 V90 A14,14 0 0 1 714,76 Z" fill="#1B2739" stroke="#26334A" stroke-width="1.5"/>
-<path d="M1072,76 L1100,104 L1072,104 Z" fill="#34D399" fill-opacity="0.18" stroke="#34D399" stroke-opacity="0.45"/>
-<rect x="732" y="116" width="300" height="9" rx="4.5" fill="#64748B" opacity="0.5"/>
-<rect x="732" y="140" width="250" height="9" rx="4.5" fill="#64748B" opacity="0.5"/>
-<rect x="732" y="164" width="192" height="9" rx="4.5" fill="#64748B" opacity="0.5"/>
+<rect x="0.75" y="0.75" width="1198.5" height="210.5" rx="18" fill="#10241A" stroke="#22442F" stroke-width="1.5"/>
+<text class="nm" x="34" y="52" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#2DD4BF">06</text>
+<text x="34" y="100" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.4" fill="#E7F5EC">Document chat</text>
+<text x="34" y="132" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#A3C2AE">Answers only from its documents, with the chunks behind each answer, or refuses.</text>
+<text x="34" y="154" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#A3C2AE">53/53 eval questions.</text>
+<rect class="ch c1" x="34" y="164" width="86" height="29" rx="14" fill="#152E21" stroke="#2C5540" stroke-width="1"/><text x="77" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#A3C2AE" text-anchor="middle">FastAPI</text><rect class="ch c2" x="135" y="164" width="94" height="29" rx="14" fill="#152E21" stroke="#2C5540" stroke-width="1"/><text x="182" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#A3C2AE" text-anchor="middle">pgvector</text><rect class="ch c3" x="244" y="164" width="62" height="29" rx="14" fill="#152E21" stroke="#2C5540" stroke-width="1"/><text x="275" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#A3C2AE" text-anchor="middle">Neon</text>
+<path d="M714,76 H1072 L1100,104 V182 A14,14 0 0 1 1086,196 H714 A14,14 0 0 1 700,182 V90 A14,14 0 0 1 714,76 Z" fill="#152E21" stroke="#22442F" stroke-width="1.5"/>
+<path d="M1072,76 L1100,104 L1072,104 Z" fill="#2DD4BF" fill-opacity="0.18" stroke="#2DD4BF" stroke-opacity="0.45"/>
+<rect x="732" y="116" width="300" height="9" rx="4.5" fill="#7F9C8B" opacity="0.5"/>
+<rect x="732" y="140" width="250" height="9" rx="4.5" fill="#7F9C8B" opacity="0.5"/>
+<rect x="732" y="164" width="192" height="9" rx="4.5" fill="#7F9C8B" opacity="0.5"/>
 <g class="hl">
-<rect x="722" y="104" width="322" height="25" rx="7" fill="#34D399" fill-opacity="0.20"/>
-<path d="M722,116 H668" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="3 4"/>
-<circle cx="662" cy="116" r="4" fill="#34D399"/>
+<rect x="722" y="104" width="322" height="25" rx="7" fill="#2DD4BF" fill-opacity="0.20"/>
+<path d="M722,116 H668" stroke="#2DD4BF" stroke-opacity="0.7" stroke-width="1.5" stroke-dasharray="3 4"/>
+<circle cx="662" cy="116" r="4" fill="#2DD4BF"/>
 </g>
-<g><rect x="1030" y="40" width="136" height="30" rx="15" fill="#34D399" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.6"/><circle cx="1048" cy="55" r="4" fill="#34D399"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle><text x="1060" y="60" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.5" fill="#34D399">WRITE-UP</text></g>
-<text class="ar" x="1136" y="104" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" fill="#34D399" fill-opacity="0.9">&#8594;</text>
-<rect class="gl" x="0" y="0" width="1200" height="212" rx="18" fill="none" stroke="#34D399" stroke-width="1.5" opacity="0"/>
+<g><rect x="1030" y="40" width="136" height="30" rx="15" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.6"/><circle cx="1048" cy="55" r="4" fill="#2DD4BF"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle><text x="1060" y="60" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.5" fill="#2DD4BF">WRITE-UP</text></g>
+<text class="ar" x="1136" y="104" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" fill="#2DD4BF" fill-opacity="0.9">&#8594;</text>
+<rect class="gl" x="0" y="0" width="1200" height="212" rx="18" fill="none" stroke="#2DD4BF" stroke-width="1.5" opacity="0"/>
 <g clip-path="url(#cc)"><g transform="skewX(-12)"><rect class="sw" x="-500" y="0" width="330" height="212" fill="url(#swg)" mask="url(#swm)"/><rect class="sw" x="-172" y="0" width="1.6" height="212" fill="url(#sgl)"/></g></g>
 </svg>
