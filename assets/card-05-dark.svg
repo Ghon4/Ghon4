@@ -4,7 +4,7 @@
 @keyframes arw{0%,5%{transform:translateX(0)}10%{transform:translateX(8px)}17%{transform:translateX(0)}100%{transform:translateX(0)}}
 @keyframes num{0%,6%{opacity:1}11%{opacity:.6}19%{opacity:1}100%{opacity:1}}
 @keyframes bdr{0%,5%{opacity:0}10%{opacity:.8}21%{opacity:0}100%{opacity:0}}
-@keyframes chipr{0%,7%{stroke:#2C5540;fill:#152E21}11%{stroke:#4ADE80;fill:#4ADE80;fill-opacity:.13}20%{stroke:#2C5540;fill:#152E21;fill-opacity:1}100%{stroke:#2C5540;fill:#152E21;fill-opacity:1}}
+@keyframes chipr{0%,7%{stroke:#2B3752;fill:#232F47}11%{stroke:#3FB950;fill:#3FB950;fill-opacity:.13}20%{stroke:#2B3752;fill:#232F47;fill-opacity:1}100%{stroke:#2B3752;fill:#232F47;fill-opacity:1}}
 .ch{animation:chipr 9s ease-in-out infinite}
 .c2{animation-delay:.09s}.c3{animation-delay:.18s}.c4{animation-delay:.27s}
 @keyframes noteout{0%,8%{opacity:.5}30%,94%{opacity:.14}100%{opacity:.5}}
@@ -23,31 +23,31 @@
 </style>
 <defs>
 <clipPath id="cc"><rect x="0" y="0" width="1200" height="212" rx="18"/></clipPath>
-<linearGradient id="swg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4ADE80" stop-opacity="0"/><stop offset="0.72" stop-color="#4ADE80" stop-opacity="0.18"/><stop offset="1" stop-color="#4ADE80" stop-opacity="0"/></linearGradient>
-<linearGradient id="sgl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4ADE80" stop-opacity="0"/><stop offset="0.3" stop-color="#4ADE80" stop-opacity="0.7"/><stop offset="0.75" stop-color="#4ADE80" stop-opacity="0.28"/><stop offset="1" stop-color="#4ADE80" stop-opacity="0"/></linearGradient>
-<linearGradient id="swv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7F5EC" stop-opacity="1"/><stop offset="0.62" stop-color="#E7F5EC" stop-opacity="0.75"/><stop offset="1" stop-color="#E7F5EC" stop-opacity="0.18"/></linearGradient>
+<linearGradient id="swg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3FB950" stop-opacity="0"/><stop offset="0.72" stop-color="#3FB950" stop-opacity="0.18"/><stop offset="1" stop-color="#3FB950" stop-opacity="0"/></linearGradient>
+<linearGradient id="sgl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3FB950" stop-opacity="0"/><stop offset="0.3" stop-color="#3FB950" stop-opacity="0.7"/><stop offset="0.75" stop-color="#3FB950" stop-opacity="0.28"/><stop offset="1" stop-color="#3FB950" stop-opacity="0"/></linearGradient>
+<linearGradient id="swv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9EFF9" stop-opacity="1"/><stop offset="0.62" stop-color="#E9EFF9" stop-opacity="0.75"/><stop offset="1" stop-color="#E9EFF9" stop-opacity="0.18"/></linearGradient>
 <mask id="swm"><rect x="-500" y="0" width="500" height="212" fill="url(#swv)"/></mask>
 </defs>
-<rect x="0.75" y="0.75" width="1198.5" height="210.5" rx="18" fill="#10241A" stroke="#22442F" stroke-width="1.5"/>
-<text class="nm" x="34" y="52" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#4ADE80">05</text>
-<text x="34" y="100" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.4" fill="#E7F5EC">On-device summary</text>
-<text x="34" y="132" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#A3C2AE">Summarizes a note on the phone with ML Kit GenAI.</text>
-<text x="34" y="154" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#A3C2AE">Text stays on the phone in local mode; cloud fallback is off until enabled. 97 tests.</text>
-<rect class="ch c1" x="34" y="164" width="86" height="29" rx="14" fill="#152E21" stroke="#2C5540" stroke-width="1"/><text x="77" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#A3C2AE" text-anchor="middle">Flutter</text><rect class="ch c2" x="135" y="164" width="126" height="29" rx="14" fill="#152E21" stroke="#2C5540" stroke-width="1"/><text x="198" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#A3C2AE" text-anchor="middle">ML Kit GenAI</text><rect class="ch c3" x="276" y="164" width="142" height="29" rx="14" fill="#152E21" stroke="#2C5540" stroke-width="1"/><text x="347" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#A3C2AE" text-anchor="middle">Kotlin channel</text>
-<rect x="700" y="76" width="400" height="120" rx="14" fill="#152E21" stroke="#22442F" stroke-width="1.5"/>
-<rect x="720" y="86" width="82" height="100" rx="13" fill="none" stroke="#22442F" stroke-width="2"/>
-<rect x="727" y="96" width="68" height="80" rx="8" fill="#10241A"/>
-<rect class="nl" x="735" y="126" width="50" height="5" rx="2.5" fill="#7F9C8B" opacity="0.5"/>
-<rect class="nl" x="735" y="142" width="42" height="5" rx="2.5" fill="#7F9C8B" opacity="0.5"/>
-<rect class="sm" x="735" y="106" width="62" height="9" rx="4.5" fill="#4ADE80" fill-opacity="0.9"/>
-<g class="cd"><path d="M986,132 C986,120 996,112 1008,112 C1014,102 1028,98 1040,104 C1050,108 1054,118 1052,126 C1062,128 1068,136 1064,144 H978 C970,142 966,136 968,130 C970,126 976,124 980,126" fill="none" stroke="#7F9C8B" stroke-width="2" stroke-linejoin="round"/>
-<path d="M972,158 L1064,98" stroke="#7F9C8B" stroke-width="2" stroke-linecap="round" opacity="0.9"/></g>
-<path d="M810,132 H946" stroke="#2C5540" stroke-width="2" stroke-dasharray="4 6" stroke-linecap="round"/>
-<path d="M938,126 L948,132 L938,138" fill="none" stroke="#2C5540" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="758" y="156" width="24" height="18" rx="4" fill="#4ADE80" fill-opacity="0.9"/>
-<g class="lk"><path d="M764,156 V150 A6,6 0 0 1 776,150 V156" fill="none" stroke="#4ADE80" stroke-width="2.5"/></g>
-<g><rect x="1030" y="40" width="136" height="30" rx="15" fill="#4ADE80" fill-opacity="0.14" stroke="#4ADE80" stroke-opacity="0.6"/><circle cx="1048" cy="55" r="4" fill="#4ADE80"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle><text x="1060" y="60" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.5" fill="#4ADE80">WRITE-UP</text></g>
-<text class="ar" x="1136" y="104" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" fill="#4ADE80" fill-opacity="0.9">&#8594;</text>
-<rect class="gl" x="0" y="0" width="1200" height="212" rx="18" fill="none" stroke="#4ADE80" stroke-width="1.5" opacity="0"/>
+<rect x="0.75" y="0.75" width="1198.5" height="210.5" rx="18" fill="#1A2337" stroke="#3F4F70" stroke-width="1.5"/>
+<text class="nm" x="34" y="52" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#3FB950">05</text>
+<text x="34" y="100" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.4" fill="#E9EFF9">On-device summary</text>
+<text x="34" y="132" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#AAB7CD">Summarizes a note on the phone with ML Kit GenAI.</text>
+<text x="34" y="154" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#AAB7CD">Text stays on the phone in local mode; cloud fallback is off until enabled. 97 tests.</text>
+<rect class="ch c1" x="34" y="164" width="86" height="29" rx="14" fill="#232F47" stroke="#2B3752" stroke-width="1"/><text x="77" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#AAB7CD" text-anchor="middle">Flutter</text><rect class="ch c2" x="135" y="164" width="126" height="29" rx="14" fill="#232F47" stroke="#2B3752" stroke-width="1"/><text x="198" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#AAB7CD" text-anchor="middle">ML Kit GenAI</text><rect class="ch c3" x="276" y="164" width="142" height="29" rx="14" fill="#232F47" stroke="#2B3752" stroke-width="1"/><text x="347" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#AAB7CD" text-anchor="middle">Kotlin channel</text>
+<rect x="700" y="76" width="400" height="120" rx="14" fill="#232F47" stroke="#3F4F70" stroke-width="1.5"/>
+<rect x="720" y="86" width="82" height="100" rx="13" fill="none" stroke="#3F4F70" stroke-width="2"/>
+<rect x="727" y="96" width="68" height="80" rx="8" fill="#1A2337"/>
+<rect class="nl" x="735" y="126" width="50" height="5" rx="2.5" fill="#8C9AB4" opacity="0.5"/>
+<rect class="nl" x="735" y="142" width="42" height="5" rx="2.5" fill="#8C9AB4" opacity="0.5"/>
+<rect class="sm" x="735" y="106" width="62" height="9" rx="4.5" fill="#3FB950" fill-opacity="0.9"/>
+<g class="cd"><path d="M986,132 C986,120 996,112 1008,112 C1014,102 1028,98 1040,104 C1050,108 1054,118 1052,126 C1062,128 1068,136 1064,144 H978 C970,142 966,136 968,130 C970,126 976,124 980,126" fill="none" stroke="#8C9AB4" stroke-width="2" stroke-linejoin="round"/>
+<path d="M972,158 L1064,98" stroke="#8C9AB4" stroke-width="2" stroke-linecap="round" opacity="0.9"/></g>
+<path d="M810,132 H946" stroke="#2B3752" stroke-width="2" stroke-dasharray="4 6" stroke-linecap="round"/>
+<path d="M938,126 L948,132 L938,138" fill="none" stroke="#2B3752" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="758" y="156" width="24" height="18" rx="4" fill="#3FB950" fill-opacity="0.9"/>
+<g class="lk"><path d="M764,156 V150 A6,6 0 0 1 776,150 V156" fill="none" stroke="#3FB950" stroke-width="2.5"/></g>
+<g><rect x="1030" y="40" width="136" height="30" rx="15" fill="#3FB950" fill-opacity="0.14" stroke="#3FB950" stroke-opacity="0.6"/><circle cx="1048" cy="55" r="4" fill="#3FB950"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle><text x="1060" y="60" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.5" fill="#3FB950">WRITE-UP</text></g>
+<text class="ar" x="1136" y="104" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" fill="#3FB950" fill-opacity="0.9">&#8594;</text>
+<rect class="gl" x="0" y="0" width="1200" height="212" rx="18" fill="none" stroke="#3FB950" stroke-width="1.5" opacity="0"/>
 <g clip-path="url(#cc)"><g transform="skewX(-12)"><rect class="sw" x="-500" y="0" width="330" height="212" fill="url(#swg)" mask="url(#swm)"/><rect class="sw" x="-172" y="0" width="1.6" height="212" fill="url(#sgl)"/></g></g>
 </svg>
