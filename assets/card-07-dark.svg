@@ -4,7 +4,7 @@
 @keyframes arw{0%,5%{transform:translateX(0)}10%{transform:translateX(8px)}17%{transform:translateX(0)}100%{transform:translateX(0)}}
 @keyframes num{0%,6%{opacity:1}11%{opacity:.6}19%{opacity:1}100%{opacity:1}}
 @keyframes bdr{0%,5%{opacity:0}10%{opacity:.8}21%{opacity:0}100%{opacity:0}}
-@keyframes chipr{0%,7%{stroke:#2C5540;fill:#152E21}11%{stroke:#2DD4BF;fill:#2DD4BF;fill-opacity:.13}20%{stroke:#2C5540;fill:#152E21;fill-opacity:1}100%{stroke:#2C5540;fill:#152E21;fill-opacity:1}}
+@keyframes chipr{0%,7%{stroke:#2C5540;fill:#152E21}11%{stroke:#4ADE80;fill:#4ADE80;fill-opacity:.13}20%{stroke:#2C5540;fill:#152E21;fill-opacity:1}100%{stroke:#2C5540;fill:#152E21;fill-opacity:1}}
 .ch{animation:chipr 9s ease-in-out infinite}
 .c2{animation-delay:.09s}.c3{animation-delay:.18s}.c4{animation-delay:.27s}
 @keyframes pulse{0%,8%{transform:translate(0,0);opacity:0}10%{opacity:1}22%{transform:translate(122px,0);opacity:1}26%,100%{opacity:0;transform:translate(122px,0)}}
@@ -25,39 +25,39 @@
 </style>
 <defs>
 <clipPath id="cc"><rect x="0" y="0" width="1200" height="212" rx="18"/></clipPath>
-<linearGradient id="swg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2DD4BF" stop-opacity="0"/><stop offset="0.72" stop-color="#2DD4BF" stop-opacity="0.18"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/></linearGradient>
-<linearGradient id="sgl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2DD4BF" stop-opacity="0"/><stop offset="0.3" stop-color="#2DD4BF" stop-opacity="0.7"/><stop offset="0.75" stop-color="#2DD4BF" stop-opacity="0.28"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/></linearGradient>
+<linearGradient id="swg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4ADE80" stop-opacity="0"/><stop offset="0.72" stop-color="#4ADE80" stop-opacity="0.18"/><stop offset="1" stop-color="#4ADE80" stop-opacity="0"/></linearGradient>
+<linearGradient id="sgl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4ADE80" stop-opacity="0"/><stop offset="0.3" stop-color="#4ADE80" stop-opacity="0.7"/><stop offset="0.75" stop-color="#4ADE80" stop-opacity="0.28"/><stop offset="1" stop-color="#4ADE80" stop-opacity="0"/></linearGradient>
 <linearGradient id="swv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7F5EC" stop-opacity="1"/><stop offset="0.62" stop-color="#E7F5EC" stop-opacity="0.75"/><stop offset="1" stop-color="#E7F5EC" stop-opacity="0.18"/></linearGradient>
 <mask id="swm"><rect x="-500" y="0" width="500" height="212" fill="url(#swv)"/></mask>
 </defs>
 <rect x="0.75" y="0.75" width="1198.5" height="210.5" rx="18" fill="#10241A" stroke="#22442F" stroke-width="1.5"/>
-<text class="nm" x="34" y="52" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#2DD4BF">07</text>
+<text class="nm" x="34" y="52" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#4ADE80">07</text>
 <text x="34" y="100" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="-0.4" fill="#E7F5EC">Bounded agent</text>
 <text x="34" y="132" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#A3C2AE">LangGraph agent on an MCP server. One GitHub issue per human approval,</text>
 <text x="34" y="154" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#A3C2AE">8 injection attacks refused.</text>
 <rect class="ch c1" x="34" y="164" width="102" height="29" rx="14" fill="#152E21" stroke="#2C5540" stroke-width="1"/><text x="85" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#A3C2AE" text-anchor="middle">LangGraph</text><rect class="ch c2" x="151" y="164" width="54" height="29" rx="14" fill="#152E21" stroke="#2C5540" stroke-width="1"/><text x="178" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#A3C2AE" text-anchor="middle">MCP</text><rect class="ch c3" x="220" y="164" width="110" height="29" rx="14" fill="#152E21" stroke="#2C5540" stroke-width="1"/><text x="275" y="183" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#A3C2AE" text-anchor="middle">PostgreSQL</text>
 <rect x="700" y="76" width="400" height="120" rx="14" fill="#152E21" stroke="#22442F" stroke-width="1.5"/>
-<rect x="716" y="108" width="52" height="52" rx="13" fill="#2DD4BF" fill-opacity="0.12" stroke="#2DD4BF" stroke-opacity="0.6" stroke-width="1.5"/>
-<circle cx="734" cy="126" r="3.5" fill="#2DD4BF"/>
-<circle cx="750" cy="134" r="3.5" fill="#2DD4BF"/>
-<circle cx="738" cy="146" r="3.5" fill="#2DD4BF"/>
+<rect x="716" y="108" width="52" height="52" rx="13" fill="#4ADE80" fill-opacity="0.12" stroke="#4ADE80" stroke-opacity="0.6" stroke-width="1.5"/>
+<circle cx="734" cy="126" r="3.5" fill="#4ADE80"/>
+<circle cx="750" cy="134" r="3.5" fill="#4ADE80"/>
+<circle cx="738" cy="146" r="3.5" fill="#4ADE80"/>
 <path d="M768,134 H830" stroke="#2C5540" stroke-width="2"/>
 <rect x="830" y="114" width="62" height="40" rx="8" fill="none" stroke="#2C5540" stroke-width="1.5"/>
 <rect x="840" y="126" width="42" height="5" rx="2.5" fill="#7F9C8B" opacity="0.55"/>
 <rect x="840" y="137" width="26" height="5" rx="2.5" fill="#7F9C8B" opacity="0.55"/>
 <path d="M892,134 H948" stroke="#2C5540" stroke-width="2"/>
-<g class="gt"><rect x="948" y="100" width="14" height="72" rx="7" fill="#2DD4BF" fill-opacity="0.25" stroke="#2DD4BF" stroke-opacity="0.8" stroke-width="1.5"/>
-<path d="M950,138 L954,143 L961,131" fill="none" stroke="#2DD4BF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="gt"><rect x="948" y="100" width="14" height="72" rx="7" fill="#4ADE80" fill-opacity="0.25" stroke="#4ADE80" stroke-opacity="0.8" stroke-width="1.5"/>
+<path d="M950,138 L954,143 L961,131" fill="none" stroke="#4ADE80" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
 <g class="cd"><rect x="986" y="108" width="98" height="52" rx="9" fill="none" stroke="#2C5540" stroke-width="1.5"/>
 <rect x="998" y="122" width="60" height="5" rx="2.5" fill="#7F9C8B" opacity="0.55"/>
 <rect x="998" y="134" width="42" height="5" rx="2.5" fill="#7F9C8B" opacity="0.55"/>
-<circle cx="1064" cy="146" r="5" fill="#2DD4BF" fill-opacity="0.8"/></g>
+<circle cx="1064" cy="146" r="5" fill="#4ADE80" fill-opacity="0.8"/></g>
 <g class="at"><path d="M1074,186 L978,150" stroke="#7F9C8B" stroke-width="2" stroke-dasharray="4 5" stroke-linecap="round"/>
 <path d="M986,146 L976,149 L984,156" fill="none" stroke="#7F9C8B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
 <g class="cx"><path d="M1002,158 L1014,170 M1014,158 L1002,170" stroke="#7F9C8B" stroke-width="2.5" stroke-linecap="round"/></g>
-<g class="pz"><circle cx="774" cy="134" r="4.5" fill="#2DD4BF"/></g>
-<g><rect x="1030" y="40" width="136" height="30" rx="15" fill="#2DD4BF" fill-opacity="0.14" stroke="#2DD4BF" stroke-opacity="0.6"/><circle cx="1048" cy="55" r="4" fill="#2DD4BF"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle><text x="1060" y="60" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.5" fill="#2DD4BF">WRITE-UP</text></g>
-<text class="ar" x="1136" y="104" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" fill="#2DD4BF" fill-opacity="0.9">&#8594;</text>
-<rect class="gl" x="0" y="0" width="1200" height="212" rx="18" fill="none" stroke="#2DD4BF" stroke-width="1.5" opacity="0"/>
+<g class="pz"><circle cx="774" cy="134" r="4.5" fill="#4ADE80"/></g>
+<g><rect x="1030" y="40" width="136" height="30" rx="15" fill="#4ADE80" fill-opacity="0.14" stroke="#4ADE80" stroke-opacity="0.6"/><circle cx="1048" cy="55" r="4" fill="#4ADE80"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle><text x="1060" y="60" font-family="'SFMono-Regular', 'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.5" fill="#4ADE80">WRITE-UP</text></g>
+<text class="ar" x="1136" y="104" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" fill="#4ADE80" fill-opacity="0.9">&#8594;</text>
+<rect class="gl" x="0" y="0" width="1200" height="212" rx="18" fill="none" stroke="#4ADE80" stroke-width="1.5" opacity="0"/>
 <g clip-path="url(#cc)"><g transform="skewX(-12)"><rect class="sw" x="-500" y="0" width="330" height="212" fill="url(#swg)" mask="url(#swm)"/><rect class="sw" x="-172" y="0" width="1.6" height="212" fill="url(#sgl)"/></g></g>
 </svg>
